@@ -4,7 +4,7 @@ Jeu solo en français inspiré du Mastermind. Ouvrir `index.html` directement da
 
 ## Règles et sources
 
-Le code contient quatre couleurs parmi rouge, bleu, vert, jaune, orange et violet. Les répétitions sont autorisées. Dix propositions valides au maximum ; quatre bien placées donnent la victoire, y compris au dixième essai. Les bien placées sont comptées en premier, puis les mal placées parmi les occurrences restantes. Chaque occurrence compte cinq fois. Une saisie invalide consomme 1 essai. Après la fin, le jeu refuse les propositions jusqu’à une nouvelle partie.
+Le code contient quatre couleurs parmi rouge, bleu, vert, jaune, orange et violet. Les répétitions sont autorisées. Dix propositions valides au maximum ; quatre bien placées donnent la victoire, y compris au dixième essai. Les bien placées sont comptées en premier, puis les mal placées parmi les occurrences restantes. Chaque occurrence compte une seule fois. Une saisie invalide consomme 1 essai. Après la fin, le jeu refuse les propositions jusqu’à une nouvelle partie.
 
 Sources fournies : « Projet — Code secret en couleurs, inspiré du Mastermind », édition 2.2, annexe `code-couleurs-1.0` ; « API commune de test — Code secret en couleurs », contrat 0.2, édition Google 1.5. Ces documents servent de spécifications du logiciel ; les remises pédagogiques restent à effectuer par l’étudiant.
 
